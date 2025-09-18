@@ -2,4 +2,4 @@
 Here lies the documentation for some basic Java knowledge, the FTC library, some information on Git(Hub), and setting up your workspace for programming. All the wiki pages explains all concepts **as concise and clear** as possible.<br/>
 Utilize the *sidebar on the right* ➡️ to navigate through the wiki pages.
 
-##### This wiki is a work in progress.
+*This wiki is a work in progress*.
