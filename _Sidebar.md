@@ -1,4 +1,4 @@
-- [Home](Home.md)  
-- [Learning Resources](Learning%20Resources.md)  
-- [FTC Documentation](ftc-documentation/How%20to%20Use.md)
-  - [DcMotor and DcMotorEx](ftc-documentation/DcMotor%20and%20DcMotorEx.md)
+- [Home](Home)  
+- [Learning Resources](Learning%20Resources)  
+- [FTC Documentation](ftc-documentation/How%20to%20Use)
+  - [DcMotor and DcMotorEx](ftc-documentation/DcMotor%20and%20DcMotorEx)
