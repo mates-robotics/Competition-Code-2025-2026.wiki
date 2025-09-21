@@ -25,39 +25,39 @@ Make sure to have Git installed onto your computer. School computers already hav
 #### Step 1: Downloading Android Studio
 Go to [https://developer.android.com/studio](https://developer.android.com/studio). Click on the download button, accept their terms and conditions, and download the executable (~1.3 GB).
 
-![Android Studio homepage](images/step1.png)
+![Android Studio homepage](step1.png)
 
 #### Step 2: Running the installer
 Run the executable, which should have the format `android-studio-[YEAR].[VERSION]-windows.exe`. Click on **Yes** on the User Account Control (UAC) prompt to allow this executable to run as an administrator.
 
-![Running the executable](images/step2.png)
+![Running the executable](step2.png)
 
 #### Step 3: Installing the base Android Studio
 Click on the **Next >** buttons to continue through the installation (the default options given are all fine). Then, click on **Install** to start the base Android Studio install.
 
-![Installing the base Android Studio](images/step3.png)
+![Installing the base Android Studio](step3.png)
 
 #### Step 4: Opening Android Studio and starting the Setup Wizard
 After you installed the base Android Studio or login into a computer with base Android Studio installed, search for and open the `Android Studio` app.
 
-![Searching for Android Studio in the Windows menu](images/step4.png)
+![Searching for Android Studio in the Windows menu](step4.png)
 
 A small window titled **Help improve Android Studio** should appear. Click on **Don't send**.
 
-![Usage statistics window](images/step4i2.png)
+![Usage statistics window](step4i2.png)
 
 You should now see the **Android Studio Setup Wizard**. Click on the **Next** button.
 
-![The Android Studio Setup Wizard](images/step4i3.png)
+![The Android Studio Setup Wizard](step4i3.png)
 
 #### Step 5: Installing other components (SDK, emulator, etc.)
 You should now see this screen:
 
-![Install screen](images/step5.png)
+![Install screen](step5.png)
 
 Check the *Standard* installation and continue, which installs the Android SDK (software development kit) and the Android device emulator. Accept the license agreement and click on Next. The installation should start. It may take a while to install everything.  
 
-![Starting the installation](images/step5i2.png)
+![Starting the installation](step5i2.png)
 
 > [!IMPORTANT]
 > **If you are installing on a school computer, or where you do not have admin privileges**, when the UAC prompt pops up, click on **No**. This will stop the installation of some components but is not a problem for our use case.  
@@ -66,16 +66,16 @@ Check the *Standard* installation and continue, which installs the Android SDK (
 #### Step 6: Cloning the MATES Github repository
 After the installation, you should see this welcome screen:
 
-![Welcome to Android Studio screen](images/step6.png)
+![Welcome to Android Studio screen](step6.png)
 
 Now, click on **Clone Repository** and paste the repository URL (as of writing this in the 2025-2026 season, it is `https://github.com/mates-robotics/Competition-Code-2025-2026`), then click on **Clone**.
 
-![Cloning the repository](images/step6i2.png)
+![Cloning the repository](step6i2.png)
 
 #### Step 7: Waiting for project setup
 If you have done everything correct, you should see the initial project window:
 
-![Project window](images/step7.png)
+![Project window](step7.png)
 
 Give it some time to download the necessary libraries and other files and import the project (about 3-5 minutes).
 
@@ -84,7 +84,7 @@ Give it some time to download the necessary libraries and other files and import
 
 You will know once everything is imported when you see this folder structure on the left-hand side (with just `FtcRobotController` and `TeamCode`):
 
-![Folder structure once everything is done](images/step7i2.png)
+![Folder structure once everything is done](step7i2.png)
 
 #### Finish
 Nice! You have just installed Android Studio and downloaded the project. You can now continue to [Using Android Studio]().
