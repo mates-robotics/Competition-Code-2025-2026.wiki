@@ -3,7 +3,26 @@
 - [Implementation](#implementation)
 - [Information](#information)
 - [Nested Classes / Enums](#nested-classes--enums)
+  - [`RunMode`](#runmode)
+  - [`ZeroPowerBehavior`](#zeropowerbehavior)
+  - [`Direction`](#direction)
 - [Methods](#methods)
+  - [`setMode(mode)`](#setmodemode)
+  - [`getMode()`](#getmode)
+  - [`setZeroPowerBehavior(zeroPowerBehavior)`](#setzeropowerbehaviorzeropowerbehavior)
+  - [`getZeroPowerBehavior()`](#getzeropowerbehavior)
+  - [`setPower(power)`](#setpowerpower)
+  - [`getPower()`](#getpower)
+  - [`setDirection(direction)`](#setdirectiondirection)
+  - [`getDirection()`](#getdirection)
+  - [`setTargetPosition(position)`](#settargetpositionposition)
+  - [`getTargetPosition()`](#gettargetposition)
+  - [`getCurrentPosition()`](#getcurrentposition)
+  - [`isBusy()`](#isbusy)
+  - [`setVelocity(angularRate)`](#setvelocityangularrate)
+  - [`setVelocity(angularRate, unit)`](#setvelocityangularrate-unit)
+  - [`getVelocity()`](#getvelocity)
+  - [`getVelocity(unit)`](#getvelocityunit)
 
 ## Implementation
 ```java
@@ -37,8 +56,6 @@ By estimation, **40-50%** of all TeleOp and Auto programs configures motors. Tha
 > If you had a sharp eye, you may ask, "If `DcMotorEx` contains all methods and enums from `DcMotor` (plus more) and all FTC motors are `DcMotorEx`, could I just use `DcMotorEx`?" **Yes, absolutely**. However, the majority of example code and documentation use `DcMotor`, so it is here for reference.
 
 ### `RunMode`
-<details>
-<summary>More information</summary>
 
 #### Implementation:
 ```java
@@ -66,11 +83,7 @@ Resets the encoder position back to 0. **99% of the time, this mode is used at t
 `RUN_TO_POSITION`
 
 The motor will move to the target location provided, in ticks. Useful for motors in lifts or arms, which have specific heights and angles it needs to move to. The target locations usually require some trial and error to perfect.
-</details>
-
 ### `ZeroPowerBehavior`
-<details>
-<summary>More information</summary>
 
 #### Implementation:
 ```java
@@ -94,11 +107,7 @@ The motor stops and then floats: external forces that attempts to turn the motor
 `UNKNOWN`
 
 Basically saying that I do not know what the motor will do when it stops.
-</details>
-
 ### `Direction`
-<details>
-<summary>More information</summary>
 
 #### Implementation:
 ```java
@@ -115,15 +124,12 @@ Should be self-explanatory. These values set the direction the motors move.
 
 #### Values:
 `FORWARD`, `REVERSE`
-</details>
 
 ## Methods
 > [!NOTE]
 > Depreciated (or unsupported) methods and methods that are almost never used are not included.
 
 ### `setMode(mode)`
-<details>
-<summary>More information</summary>
 
 #### Implementation
 ```java
@@ -138,12 +144,8 @@ Sets the run mode of the motor. See [`RunMode`](#runmode) for more information.
 
 The run mode to set.
 
-</details>
-
 
 ### `getMode()`
-<details>
-<summary>More information</summary>
 
 #### Implementation
 ```java
@@ -156,11 +158,7 @@ Gets the current run mode. See [`RunMode`](#runmode) for more information.
 #### Returns
 The current run mode.
 
-</details>
-
 ### `setZeroPowerBehavior(zeroPowerBehavior)`
-<details>
-<summary>More information</summary>
 
 #### Implementation
 ```java
@@ -175,11 +173,7 @@ Sets the behavior of the motor when a power level of zero is applied.
 
 The zero-power behavior to be set.
 
-</details>
-
 ### `getZeroPowerBehavior()`
-<details>
-<summary>More information</summary>
 
 #### Implementation
 ```java
@@ -192,13 +186,9 @@ Gets the current behavior when a power level of zero is applied.
 #### Returns
 The current zero-power behavior.
 
-</details>
-
-### Used with `RUN_WITHOUT_ENCODER` Run Mode
+#### Used with `RUN_WITHOUT_ENCODER` Run Mode
 
 ### `setPower(power)`
-<details>
-<summary>More information</summary>
 
 #### Implementation
 ```java
@@ -215,11 +205,7 @@ Sets the power level of the motor relative to the maximum possible power the mot
 
 The power as a fraction of the maximum power or speed the motor can provide. Accepts a value between `-1.0` and `1.0`.
 
-</details>
-
 ### `getPower()`
-<details>
-<summary>More information</summary>
 
 #### Implementation
 ```java
@@ -235,11 +221,7 @@ The power level of the motor, as a fraction of the maximum power or speed the mo
 > [!NOTE]
 > If you set a negative value for `setPower()`, such as `setPower(-0.5)`, `getPower()` returns its absolute value, `0.5`. Negative power is essentially turning the motor in the opposite direction and essentially does not affect the power.
 
-</details>
-
 ### `setDirection(direction)`
-<details>
-<summary>More information</summary>
 
 #### Implementation
 ```java
@@ -254,11 +236,7 @@ Sets the direction of the motor.
 
 The direction you want the motor to go. See above for possible values.
 
-</details>
-
 ### `getDirection()`
-<details>
-<summary>More information</summary>
 
 #### Implementation
 ```java
@@ -271,14 +249,10 @@ Gets the direction of the motor.
 #### Returns
 The direction that the motor is currently facing.
 
-</details>
 
-
-### Used with `RUN_TO_POSITION` Run Mode
+#### Used with `RUN_TO_POSITION` Run Mode
 
 ### `setTargetPosition(position)`
-<details>
-<summary>More information</summary>
 
 #### Implementation
 ```java
@@ -293,11 +267,7 @@ Sets the target position for the motor to advance / retreat, then actively hold.
 
 The target encoder position that the motor should go to, in ticks. This may take trial and error to get correct. This value can be negative, which would move the motor in the reverse direction.
 
-</details>
-
 ### `getTargetPosition()`
-<details>
-<summary>More information</summary>
 
 #### Implementation
 ```java
@@ -310,12 +280,8 @@ Gets the target position that the motor is moving to.
 #### Returns
 The target encoder position of the motor, in ticks.
 
-</details>
-
 ### `getCurrentPosition()`
 
-<details>
-<summary>More information</summary>
 
 #### Implementation
 ```java
@@ -328,11 +294,7 @@ As the name implies, gets the current position of the motor when the method is c
 #### Returns
 The current encoder position of the motor, in ticks.
 
-</details>
-
 ### `isBusy()`
-<details>
-<summary>More information</summary>
 
 #### Implementation
 ```java
@@ -345,15 +307,11 @@ Checks if the motor is currently advancing or retreating to a target position.
 #### Returns
 True if the motor is currently turning to a target position, false if it is not moving and idle.
 
-</details>
-
-### Used with `RUN_WITH_ENCODER` Run Mode
+#### Used with `RUN_WITH_ENCODER` Run Mode
 > [!WARNING]
 > All methods in this section are **only** part of the `DcMotorEx` class.
 
 ### `setVelocity(angularRate)`
-<details>
-<summary>More information</summary>
 
 #### Implementation
 ```java
@@ -368,11 +326,7 @@ Sets the velocity of the motor.
 
 The desired velocity, in ticks per second (TPS).
 
-</details>
-
 ### `setVelocity(angularRate, unit)`
-<details>
-<summary>More information</summary>
 
 #### Implementation
 ```java
@@ -391,11 +345,7 @@ The desired velocity, in the specific units per second.
 
 The desired angle unit. This can be two values: `AngleUnit.DEGREES` and `AngleUnit.RADIANS`.
 
-</details>
-
 ### `getVelocity()`
-<details>
-<summary>More information</summary>
 
 #### Implementation
 ```java
@@ -408,11 +358,7 @@ Gets the current velocity of the motor in ticks per second.
 #### Returns
 The current velocity of the motor, in ticks per second (TPS).
 
-</details>
-
 ### `getVelocity(unit)`
-<details>
-<summary>More information</summary>
 
 #### Implementation
 ```java
@@ -429,5 +375,3 @@ The desired angle unit that the velocity should be expressed in. This can be two
 
 #### Returns
 The current velocity of the motor, in the specified angular unit per second (degrees or radians).
-
-</details>

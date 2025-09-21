@@ -3,9 +3,16 @@
 - [Implementation](#implementation)
 - [Information](#information)
 - [Nested Classes / Enums](#nested-classes--enums)
+  - [`Direction`](#direction)
 - [Shared Methods](#shared-methods)
+  - [`setDirection(direction)`](#setdirectiondirection)
+  - [`getDirection()`](#getdirection)
 - [`Servo`-Exclusive Methods](#servo-exclusive-methods)
+  - [`setPosition(position)`](#setpositionposition)
+  - [`getPosition()`](#getposition)
 - [`CRServo`-Exclusive Methods](#crservo-exclusive-methods)
+  - [`setPower(power)`](#setpowerpower)
+  - [`getPower()`](#getpower)
 
 ## Implementation
 ```java
@@ -31,8 +38,6 @@ extends DcMotorSimple
 > This enum exists in both interfaces, although the location where both interfaces get this method are different.
 
 ### `Direction`
-<details>
-<summary>More information</summary>
 
 #### Implementation:
 ```java
@@ -50,13 +55,9 @@ Should be self-explanatory. These values set the direction the servos move.
 #### Values:
 `FORWARD`, `REVERSE`
 
-</details>
-
 ## Shared Methods
 
 ### `setDirection(direction)`
-<details>
-<summary>More information</summary>
 
 #### Implementation:
 ```java
@@ -77,11 +78,7 @@ Sets the direction of the servo.
 
 The direction you want the servo to go (either `FORWARD` or `REVERSE`).
 
-</details>
-
 ### `getDirection()`
-<details>
-<summary>More information</summary>
 
 #### Implementation:
 ```java
@@ -99,13 +96,9 @@ Gets the current direction of the servo.
 #### Returns
 The direction that the servo is set to go (either `FORWARD` or `REVERSE`).
 
-</details>
-
 ## `Servo`-Exclusive Methods
 
 ### `setPosition(position)`
-<details>
-<summary>More information</summary>
 
 #### Implementation:
 ```java
@@ -120,11 +113,7 @@ Instructs the servo to move to the specified position, expressed as a fraction o
 
 The position to where the servo should move, which is expressed as a fraction of its available range. This value should between the range `[0.0, 1.0]`.
 
-</details>
-
 ### `getPosition()`
-<details>
-<summary>More information</summary>
 
 #### Implementation:
 ```java
@@ -139,13 +128,9 @@ Returns the position where the servo was last instructed to move. This does **NO
 #### Returns
 This returns the last position the servo was commanded to move. If this does not exist yet (like, for instance, just after instantiating the `Servo` object), this method returns `Double.NaN` (not a number).
 
-</details>
-
 ## `CRServo`-Exclusive Methods
 
 ### `setPower(power)`
-<details>
-<summary>More information</summary>
 
 #### Implementation
 ```java
@@ -160,11 +145,7 @@ Sets the power level of the servo relative to the maximum possible power the ser
 
 The power as a fraction of the maximum power or speed the `CRServo` can provide. Accepts a value between `-1.0` and `1.0`.
 
-</details>
-
 ### `getPower()`
-<details>
-<summary>More information</summary>
 
 #### Implementation
 ```java
@@ -179,5 +160,3 @@ The power level of the `CRServo`, as a fraction of the maximum power or speed th
 
 > [!NOTE]
 > If you set a negative value for `setPower()`, such as `setPower(-0.5)`, `getPower()` returns its absolute value, `0.5`. Negative power is essentially turning the `CRServo` in the opposite direction and essentially does not affect the power.
-
-</details>
