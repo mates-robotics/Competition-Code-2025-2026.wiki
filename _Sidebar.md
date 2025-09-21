@@ -1,5 +1,7 @@
 - [Home](Home)  
 - [Learning Resources](Learning%20Resources)  
+- [Android Studio and Using Git](Android%20Studio%20Primer)
+  - [Installing and Setting Up Android Studio](Setup%20Android%20Studio)
 - [FTC Documentation](How%20to%20Use)
   - [DcMotor and DcMotorEx](DcMotor%20and%20DcMotorEx)
   - [Servo and CRServo](Servo%20and%20CRServo)

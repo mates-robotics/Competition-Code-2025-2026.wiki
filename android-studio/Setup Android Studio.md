@@ -87,4 +87,4 @@ You will know once everything is imported when you see this folder structure on 
 ![Folder structure once everything is done](images/step7i2.png)
 
 #### Finish
-Nice! You have just installed Android Studio and downloaded the project
+Nice! You have just installed Android Studio and downloaded the project. You can now continue to [Using Android Studio]().
