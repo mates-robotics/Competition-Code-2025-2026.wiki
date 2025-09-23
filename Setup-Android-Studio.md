@@ -14,7 +14,8 @@
 ### Setting Up and Using Android Studio
 > [!NOTE]
 > Installation instructions and pictures are in Windows, which will be different on macOS and Linux. However, the Android Studio UI is almost exactly the same on all three platforms.  
-> **After installing Android Studio on your respective operating system**, go to [Step 6](#step-6-cloning-the-mates-github-repository) to clone the MATES Robotics repository and setup the environment.
+> For **macOS** users, follow Steps 0 and 1 and open the DMG file you downloaded. Then, drag the Android Studio app into your **Applications** folder. Then, go to [Step 4](#step-4-opening-android-studio-and-starting-the-setup-wizard).  
+> For **Linux** users, follow the instructions highlighted [here](https://developer.android.com/studio/install#linux:~:text=To%20install%20Android%20Studio%20on%20Linux,from%20the%20Android%20Studio%20menu%20bar.), then come back to [Step 4](#step-4-opening-android-studio-and-starting-the-setup-wizard) when you get to the Setup Wizard.
 
 > [!IMPORTANT]
 > Skip to [Step 4](#step-4-opening-android-studio-and-starting-the-setup-wizard) if you are installing from a school computer, as the initial setup has already been done and you do not have admin privileges.
